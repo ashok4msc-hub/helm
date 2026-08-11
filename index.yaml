@@ -131,4 +131,3 @@ entries:
     urls:
     - https://lerndevops.github.io/helm-charts/packages/testapp-0.1.tgz
     version: "0.1"
-generated: "2023-10-09T18:05:57.810203797Z"
