@@ -1,37 +1,52 @@
 ## if-else Syntax
-```t
+
+{% raw %}
+```gotemplate
 {{ if PIPELINE }}
     # Do something
-{{ else if OTHER PIPELINE }}
+{{ else if OTHER_PIPELINE }}
     # Do something else
 {{ else }}
     # Default case
 {{ end }}
 ```
-## logic flow control functions
-* [Logic and Flow Control Functions](https://helm.sh/docs/chart_template_guide/function_list/#logic-and-flow-control-functions)
-* Helm includes numerous logic and control flow functions including and, coalesce, default, empty, eq, fail, ge, gt, le, lt, ne, not, and or.
+{% endraw %}
+
+## Logic and Flow Control Functions
+
+- [Logic and Flow Control Functions](https://helm.sh/docs/chart_template_guide/function_list/#logic-and-flow-control-functions)
+- Helm includes numerous logic and control flow functions including `and`, `coalesce`, `default`, `empty`, `eq`, `fail`, `ge`, `gt`, `le`, `lt`, `ne`, `not`, and `or`.
+
 ---
+
 ## if-else eq
-#### examin the iechart1 from [github repo](iechart1/) 
 
-```sh
-# get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart1
-```
-```sh
-cat values.yaml  # observe the values 
-cat templates/deployment.yaml  # observe if else condition used for replicas 
-```
-```sh
-# dry run the chart and observe the output rendered properly 
+#### Examine the iechart1 chart from [github repo](iechart1/)
+
+```bash
+# Get the chart locally
+cd $HOME
+git clone https://github.com/lerndevops/helm-charts
 
 cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart1
-helm install iec1 . --dry-run 
 ```
+
+```bash
+# Observe the values and templates
+cat values.yaml
+cat templates/deployment.yaml
+```
+
+```bash
+# Dry run the chart and observe the rendered output
+
+cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart1
+
+helm install iec1-rel . --dry-run
+```
+
 ```yaml
-# output as below 
+# Sample output
 
 NAME: iec1-rel
 LAST DEPLOYED: Tue Oct 10 20:14:17 2023
@@ -39,7 +54,9 @@ NAMESPACE: default
 STATUS: pending-install
 REVISION: 1
 TEST SUITE: None
+
 HOOKS:
+
 MANIFEST:
 ---
 # Source: iec1/templates/deployment.yaml
@@ -58,65 +75,92 @@ spec:
         app: iec
     spec:
       containers:
-      - name: sampleapp
-        image: docker.io/lerndevops/samples:pyapp-v2
-        ports:
-        - containerPort: 8080
+        - name: sampleapp
+          image: docker.io/lerndevops/samples:pyapp-v2
+          ports:
+            - containerPort: 8080
 ```
+
 ---
+
 ## if-else AND
-#### examin the iechart2 from [github repo](iechart2/) 
 
-```sh
-# get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart2
-```
-```sh
-cat values.yaml  # observe the values 
-cat templates/deployment.yaml  # observe if else condition used for replicas 
-```
-```sh
-# dry run the chart and observe the output rendered properly 
+#### Examine the iechart2 chart from [github repo](iechart2/)
+
+```bash
+# Get the chart locally
+cd $HOME
+git clone https://github.com/lerndevops/helm-charts
 
 cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart2
-helm install iec2 . --dry-run 
 ```
+
+```bash
+# Observe the values and templates
+cat values.yaml
+cat templates/deployment.yaml
+```
+
+```bash
+# Dry run the chart and observe the rendered output
+
+cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart2
+
+helm install iec2-rel . --dry-run
+```
+
 ---
+
 ## if-else OR
-#### examin the iechart3 from [github repo](iechart3/) 
 
-```sh
-# get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart3
-```
-```sh
-cat values.yaml  # observe the values 
-cat templates/deployment.yaml  # observe if else condition used for replicas 
-```
-```sh
-# dry run the chart and observe the output rendered properly 
+#### Examine the iechart3 chart from [github repo](iechart3/)
+
+```bash
+# Get the chart locally
+cd $HOME
+git clone https://github.com/lerndevops/helm-charts
 
 cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart3
-helm install iec3 . --dry-run 
 ```
+
+```bash
+# Observe the values and templates
+cat values.yaml
+cat templates/deployment.yaml
+```
+
+```bash
+# Dry run the chart and observe the rendered output
+
+cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart3
+
+helm install iec3-rel . --dry-run
+```
+
 ---
+
 ## if-else NOT
-#### examin the iechart4 from [github repo](iechart4/) 
 
-```sh
-# get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart4
-```
-```sh
-cat values.yaml  # observe the values 
-cat templates/deployment.yaml  # observe if else condition used for replicas 
-```
-```sh
-# dry run the chart and observe the output rendered properly 
+#### Examine the iechart4 chart from [github repo](iechart4/)
+
+```bash
+# Get the chart locally
+cd $HOME
+git clone https://github.com/lerndevops/helm-charts
 
 cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart4
-helm install iec4 . --dry-run 
+```
+
+```bash
+# Observe the values and templates
+cat values.yaml
+cat templates/deployment.yaml
+```
+
+```bash
+# Dry run the chart and observe the rendered output
+
+cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart4
+
+helm install iec4-rel . --dry-run
 ```
