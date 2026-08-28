@@ -3,15 +3,15 @@
 ## lets get the example chart from [GitHub Repo](../../chart-sources/springboot-app/) 
 ```sh
 ## clone the git repo 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts.git
+cd $HOME ; git clone https://github.com/nareshwart/helm.git
 
 ## change to chart directory 
-cd $HOME/helm-charts/chart-sources/springboot-app
+cd $HOME/helm/chart-sources/springboot-app
 ```
 
 ## inspect the Chart.yaml
 ```sh
-cat $HOME/helm-charts/chart-sources/springboot-app/Chart.yaml 
+cat $HOME/helm/chart-sources/springboot-app/Chart.yaml 
 ```
 ```yaml
 # output can be see as below 
@@ -29,7 +29,7 @@ dependencies:
 
 ```sh 
 # look for the content of the charts directory  
-ls -l $HOME/helm-charts/chart-sources/springboot-app/charts 
+ls -l $HOME/helm/chart-sources/springboot-app/charts 
 ```
 
 ## Helm Dependency Commands - List and Update
@@ -45,7 +45,7 @@ mongodb	1.0    	          	unpacked
 #### **helm dependency update:** update sprintboot-app chart `charts/` folded based on the contents of file `Chart.yaml`
 ```sh 
 # Helm Dependency Update 
-cd $HOME/helm-charts/chart-sources/springboot-app
+cd $HOME/helm/chart-sources/springboot-app
 helm dep update 
 ```
 ```sh
@@ -61,13 +61,13 @@ Deleting outdated charts
 * **The Chart.lock file lists the exact versions of immediate dependencies and their dependencies and so on.**
 
 ```sh
-cat $HOME/helm-charts/chart-sources/springboot-app/Chart.lock
+cat $HOME/helm/chart-sources/springboot-app/Chart.lock
 ```
 
 ## use the dependency charts from remote repositories 
 #### lets update the `Chart.yaml` as below 
 ```sh 
-vi $HOME/helm-charts/chart-sources/springboot-app/Chart.yaml
+vi $HOME/helm/chart-sources/springboot-app/Chart.yaml
 ```
 ```yaml 
 apiVersion: v2
@@ -77,7 +77,7 @@ description: A Helm chart for Spring application
 dependencies:
   - name: mongodb
     version: "1.0"
-    repository: "https://lerndevops.github.io/helm-charts/"
+    repository: "https://nareshwart.github.io/helm/"
   - name: mysql
     version: "9.9.0"
     repository: "https://charts.bitnami.com/bitnami"
@@ -85,22 +85,22 @@ dependencies:
 ```
 #### lets also delete the local charts/ directory in springboot-app chart
 ```sh
-cd $HOME/helm-charts/chart-sources/springboot-app
+cd $HOME/helm/chart-sources/springboot-app
 rm -rf charts/
 ```
 #### now let run dependency list 
 ```sh 
-cd $HOME/helm-charts/chart-sources/springboot-app
+cd $HOME/helm/chart-sources/springboot-app
 helm dep list 
 
 ## output 
 NAME   	VERSION	REPOSITORY                               	STATUS
-mongodb	1.0    	https://lerndevops.github.io/helm-charts/	missing
+mongodb	1.0    	https://nareshwart.github.io/helm/	missing
 mysql  	9.9.0  	https://charts.bitnami.com/bitnami       	missing
 ```
 #### run the dependency update to get missing charts 
 ```sh
-cd $HOME/helm-charts/chart-sources/springboot-app
+cd $HOME/helm/chart-sources/springboot-app
 helm dep update 
 ```
 ```t
@@ -109,7 +109,7 @@ Hang tight while we grab the latest from your chart repositories...
 ...Successfully got an update from the "bitnami" chart repository
 Update Complete. ⎈Happy Helming!⎈
 Saving 2 charts
-Downloading mongodb from repo https://lerndevops.github.io/helm-charts/
+Downloading mongodb from repo https://nareshwart.github.io/helm/
 Downloading mysql from repo https://charts.bitnami.com/bitnami
 Deleting outdated charts
 ```
@@ -121,7 +121,7 @@ helm dep list
 
 # output 
 NAME   	VERSION	REPOSITORY                               	STATUS
-mongodb	1.0    	https://lerndevops.github.io/helm-charts/	ok
+mongodb	1.0    	https://nareshwart.github.io/helm/	ok
 mysql  	9.9.0  	https://charts.bitnami.com/bitnami       	ok
 ```
 
@@ -201,7 +201,7 @@ helm dep update
 
 ```sh
 # helm dependency build
-cd $HOME/helm-charts/chart-sources/springboot-app
+cd $HOME/helm/chart-sources/springboot-app
 helm dependency build 
 ```
 
@@ -209,7 +209,7 @@ helm dependency build
 - **When we are using Helm with DevOps pipelines across environments "@REPO" approach is not recommended**
 - **REPO-URL approach (repository: "https://charts.bitnami.com/bitnami") is always recommended**
 ```sh
-cd $HOME/helm-charts/chart-sources/springboot-app
+cd $HOME/helm/chart-sources/springboot-app
 ```
 ```sh
 # With Repository URL (Recommended approach)

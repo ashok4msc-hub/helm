@@ -1,6 +1,6 @@
 repositories:
-  - name: lerndevops
-    url: https://lerndevops.github.io/helm-charts/
+  - name: nareshwart
+    url: https://nareshwart.github.io/helm/
   - name: bitnami
     url: https://charts.bitnami.com/bitnami
   - name: jenkins
@@ -12,5 +12,5 @@ releases:
     createNamespace: true
     atomic: true
     #vaulues:
-    chart: lerndevops/nginxdemo
+    chart: nareshwart/nginxdemo
     version: 0.3

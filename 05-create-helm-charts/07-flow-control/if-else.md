@@ -26,9 +26,9 @@
 ```bash
 # Get the chart locally
 cd $HOME
-git clone https://github.com/lerndevops/helm-charts
+git clone https://github.com/nareshwart/helm
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart1
+cd $HOME/helm/05-create-helm-charts/07-flow-control/iechart1
 ```
 
 ```bash
@@ -40,7 +40,7 @@ cat templates/deployment.yaml
 ```bash
 # Dry run the chart and observe the rendered output
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart1
+cd $HOME/helm/05-create-helm-charts/07-flow-control/iechart1
 
 helm install iec1-rel . --dry-run
 ```
@@ -90,9 +90,9 @@ spec:
 ```bash
 # Get the chart locally
 cd $HOME
-git clone https://github.com/lerndevops/helm-charts
+git clone https://github.com/nareshwart/helm
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart2
+cd $HOME/helm/05-create-helm-charts/07-flow-control/iechart2
 ```
 
 ```bash
@@ -104,7 +104,7 @@ cat templates/deployment.yaml
 ```bash
 # Dry run the chart and observe the rendered output
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart2
+cd $HOME/helm/05-create-helm-charts/07-flow-control/iechart2
 
 helm install iec2-rel . --dry-run
 ```
@@ -118,9 +118,9 @@ helm install iec2-rel . --dry-run
 ```bash
 # Get the chart locally
 cd $HOME
-git clone https://github.com/lerndevops/helm-charts
+git clone https://github.com/nareshwart/helm
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart3
+cd $HOME/helm/05-create-helm-charts/07-flow-control/iechart3
 ```
 
 ```bash
@@ -132,7 +132,7 @@ cat templates/deployment.yaml
 ```bash
 # Dry run the chart and observe the rendered output
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart3
+cd $HOME/helm/05-create-helm-charts/07-flow-control/iechart3
 
 helm install iec3-rel . --dry-run
 ```
@@ -146,9 +146,9 @@ helm install iec3-rel . --dry-run
 ```bash
 # Get the chart locally
 cd $HOME
-git clone https://github.com/lerndevops/helm-charts
+git clone https://github.com/nareshwart/helm
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart4
+cd $HOME/helm/05-create-helm-charts/07-flow-control/iechart4
 ```
 
 ```bash
@@ -160,7 +160,7 @@ cat templates/deployment.yaml
 ```bash
 # Dry run the chart and observe the rendered output
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/iechart4
+cd $HOME/helm/05-create-helm-charts/07-flow-control/iechart4
 
 helm install iec4-rel . --dry-run
 ```

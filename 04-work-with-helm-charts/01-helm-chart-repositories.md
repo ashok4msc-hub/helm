@@ -22,7 +22,7 @@
 # Add Helm Repository
     helm repo add <DESIRED-NAME> <HELM-REPO-URL>
     helm repo add mybitnami https://charts.bitnami.com/bitnami
-    helm repo add lerndevops https://lerndevops.github.io/helm-charts/
+    helm repo add nareshwart https://nareshwart.github.io/helm/
 
 # List Helm Repositories in local
     helm repo list
@@ -34,27 +34,27 @@
 
 # search all Helm Charts from a repository
     helm search repo <repo name used while adding>
-    helm search repo lerndevops
+    helm search repo nareshwart
 
 # search a Helm Chart from a reqpository 
     helm search repo <repo name used while adding>/<chart name>
-    helm search repo lerndevops/nginxdemo
+    helm search repo nareshwart/nginxdemo
 ```
 
 ## know about the remote chart 
 
 ### helm show 
 ```t 
-helm repo add lerndevops https://lerndevops.github.io/helm-charts/
+helm repo add nareshwart https://nareshwart.github.io/helm/
 
-helm show all lerndevops/nginxdemo
+helm show all nareshwart/nginxdemo
 ```
 
 ### helm template
 ```t
-helm repo add lerndevops https://lerndevops.github.io/helm-charts/
+helm repo add nareshwart https://nareshwart.github.io/helm/
 
-helm template lerndevops/nginxdemo
+helm template nareshwart/nginxdemo
 ```
 
 ## download a chart to local 
@@ -62,13 +62,13 @@ helm template lerndevops/nginxdemo
 ### helm pull 
 
 ```sh 
-helm repo add lerndevops https://lerndevops.github.io/helm-charts/
+helm repo add nareshwart https://nareshwart.github.io/helm/
 ```
 ```sh
 cd $HOME
 
 #download a tar bundle of specified chart 
-helm pull lerndevops/sampleapp
+helm pull nareshwart/sampleapp
 
 devops@kube-master:~$ ls -l $HOME
 -rw-r--r-- 1 devops devops 864 Oct  9 17:18 sampleapp-0.3.tgz
@@ -76,7 +76,7 @@ devops@kube-master:~$ ls -l $HOME
 
 ```sh
 # downlaod & untar a specified chart to current directory 
-helm pull lerndevops/sampleapp --untar
+helm pull nareshwart/sampleapp --untar
 
 devops@kube-master:~$ ls -l $HOME
 drwxr-xr-x  3 devops devops  4096 Oct  9 17:19 sampleapp
@@ -84,7 +84,7 @@ drwxr-xr-x  3 devops devops  4096 Oct  9 17:19 sampleapp
 
 ```sh
 # downalod & untar a specified chart to a specific directory 
-helm pull lerndevops/sampleapp --untar --untardir /tmp
+helm pull nareshwart/sampleapp --untar --untardir /tmp
 
 devops@kube-master:~$ ls -l /tmp
 drwxr-xr-x  3 devops devops 4096 Oct  9 17:25 sampleapp

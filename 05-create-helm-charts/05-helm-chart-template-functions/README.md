@@ -33,9 +33,9 @@
 - Action elements defined inside the `{{ }}` will help us to retrieve data from other sources (example: `.Chart.Name`).
 ### Valid Action Element
 ```yaml
-helm repo add lerndevops https://lerndevops.github.io/helm-charts/
+helm repo add nareshwart https://nareshwart.github.io/helm/
 cd $HOME
-helm pull lerndevops/app1 --untar
+helm pull nareshwart/app1 --untar
 cat $HOME/app1/templates/deployment.yaml 
 
 apiVersion: apps/v1

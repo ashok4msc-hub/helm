@@ -5,7 +5,7 @@
 
 ```t
 # Helm install --dry-run
-    helm install test lerndevops/sampleapp --dry-run
+    helm install test nareshwart/sampleapp --dry-run
 Note: observe the yaml printed on CLI
 
 # List Helm Release 
@@ -20,7 +20,7 @@ Note: no release will be found with name test
 
 ```t
 # Helm install --dry-run
-    helm install test lerndevops/nginxdemo --dry-run
+    helm install test nareshwart/nginxdemo --dry-run
 Note: observe the yaml printed on CLI, with few additional information 
 
 # List Helm Release 
@@ -37,7 +37,7 @@ Note: a release will be found with name test
 ```t
 # Install helm with --generate-name flag
     helm install <repo_name_in_your_local_desktop/chart_name> --generate-name
-    helm install lerndevops/mongodb --generate-name
+    helm install nareshwart/mongodb --generate-name
 
 # List Helm Releases
     helm list
@@ -61,7 +61,7 @@ Observation:
 
 ```t
 # Install Helm Chart 
-    helm install test007 lerndevops/sampleapp
+    helm install test007 nareshwart/sampleapp
 
 # List Helm Release
     helm list 
@@ -73,7 +73,7 @@ Observation:
 > ### Install Helm Chart - Release: test008
 ```t
 # Install Helm Chart 
-    helm install test008 lerndevops/sampleapp
+    helm install test008 nareshwart/sampleapp
 
 expected to see below error 
 
@@ -102,7 +102,7 @@ Find the test008 release failed status
 
 ```t
 # Install Helm Chart 
-    helm install test008 lerndevops/sampleapp --atomic
+    helm install test008 nareshwart/sampleapp --atomic
 
 Error: INSTALLATION FAILED: release test008 failed, and has been uninstalled due to atomic being set: 1 error occurred:
 	* Service "test008-sampleapp" is invalid: spec.ports[0].nodePort: Invalid value: 32105: provided port is already allocated
@@ -134,7 +134,7 @@ Note:
     kubectl get ns
 
 # Install Helm Release by creating Kubernetes Namespace
-    helm install nginxtest lerndevops/nginxdemo --version "0.1" --namespace dev --create-namespace 
+    helm install nginxtest nareshwart/nginxdemo --version "0.1" --namespace dev --create-namespace 
 
 # List Kubernetes Namespaces 
     kubectl get ns
@@ -150,7 +150,7 @@ Note:
     kubectl get deploy -n dev
 
 # Helm Upgrade
-    helm upgrade nginxtest lerndevops/nginxdemo --version "0.2" --namespace dev 
+    helm upgrade nginxtest nareshwart/nginxdemo --version "0.2" --namespace dev 
 
 # Uninstall Helm Releas
     helm uninstall nginxtest --namespace dev

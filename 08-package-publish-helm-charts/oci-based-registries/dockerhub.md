@@ -2,14 +2,14 @@
 
 ## Package a Helm Chart
 
-### lets use the helm charts from [Github Repo](https://github.com/lerndevops/helm-charts/tree/main/chart-sources)
+### lets use the helm charts from [Github Repo](https://github.com/nareshwart/helm/tree/main/chart-sources)
 ```sh
 # clone github repo 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
+cd $HOME ; git clone https://github.com/nareshwart/helm
 ```
 ```sh
 # inspect the Helm Charts
-ls -l $HOME/helm-charts/chart-sources
+ls -l $HOME/helm/chart-sources
 ```
 ```sh
 # create directory to put all helm chart packages 
@@ -18,12 +18,12 @@ mkdir $HOME/helm-packages
 ```sh
 # package a single chart 
 cd $HOME/helm-packages
-helm package $HOME/helm-charts/chart-sources/helloapp/
+helm package $HOME/helm/chart-sources/helloapp/
 ```
 ```sh
 # package all charts 
 cd $HOME/helm-packages
-helm package $HOME/helm-charts/chart-sources/*
+helm package $HOME/helm/chart-sources/*
 ```
 ### Note: `helm package will create the tar bundles of all charts provided`
 
@@ -58,7 +58,7 @@ helm push nginxdemo-0.4.tgz oci://registry-1.docker.io/lerndevops
 ## Update and Push Chart Version: 0.5
 # Package with Chart Version and App Version 5.0
 
-helm package $HOME/helm-charts/chart-sources/nginxdemo --version 0.5 --app-version 5.0
+helm package $HOME/helm/chart-sources/nginxdemo --version 0.5 --app-version 5.0
 helm push nginxdemo-0.5.tgz oci://registry-1.docker.io/lerndevops
 ```
 ```t
@@ -74,27 +74,27 @@ rm -rf *
 ```
 ```sh
 # Helm Pull
-helm pull oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.1
-helm pull oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.2
+helm pull oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.1
+helm pull oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.2
 ```
 ## Helm Template and Show Commands
 ```sh
 # Helm Template Command
-helm template <my-release> oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.1
-helm template mynginx oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.1
-helm template mynginx oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.2
+helm template <my-release> oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.1
+helm template mynginx oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.1
+helm template mynginx oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.2
 ```
 ```sh
 # Helm Show Command
-helm show all oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.1
-helm show all oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.2
+helm show all oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.1
+helm show all oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.2
 ```
 
 ## Helm Install and Upgrade from OCI Registry
 ```sh
 # Helm Install
-helm install <my-release> oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.1
-helm install mynginx oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.1
+helm install <my-release> oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.1
+helm install mynginx oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.1
 ```
 ```sh
 # Helm Status
@@ -102,5 +102,5 @@ helm status mynginx --show-resources
 ```
 ```sh
 # Helm Upgrade
-helm upgrade mynginx oci://registry-1.docker.io/lerndevops/nginxdemo --version 0.2
+helm upgrade mynginx oci://registry-1.docker.io/nareshwart/nginxdemo --version 0.2
 ```

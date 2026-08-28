@@ -2,7 +2,7 @@
 
 ```t
 # add a repo to local 
-    helm repo add lerndevops https://lerndevops.github.io/helm-charts/
+    helm repo add nareshwart https://nareshwart.github.io/helm/
 
 # Update Helm Repo
 
@@ -11,13 +11,13 @@
 
 # get the latest list of chart from mentioned repository only
     helm repo update <reponame used while adding>
-    helm repo update lerndevops  
+    helm repo update nareshwart  
 
 # Install Helm Chart
     helm repo list 
-    helm search repo lerndevops
+    helm search repo nareshwart
     helm install <RELEASE-NAME> <repo_name_in_your_local_desktop/chart_name>
-    helm install sampleapp lerndevops/sampleapp
+    helm install sampleapp nareshwart/sampleapp
 ```
 
 ## List Helm Releases

@@ -5,7 +5,7 @@
 ```t
 # Add Helm Repository
 $ helm repo list
-helm repo add lerndevops https://lerndevops.github.io/helm-charts/
+helm repo add nareshwart https://nareshwart.github.io/helm/
 $ helm repo list
 $ helm repo update 
 

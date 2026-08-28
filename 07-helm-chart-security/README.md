@@ -87,10 +87,10 @@ cp ~/.gnupg/demo-privatekey.gpg $HOME/charts/private-key/
 ```
 ```sh
 ## add a helm chart to charts directory  
-helm repo add lerndevops https://lerndevops.github.io/helm-charts/
-helm search repo lerndevops
+helm repo add nareshwart https://nareshwart.github.io/helm/
+helm search repo nareshwart
 
-helm pull lerndevops/sampleapp --version 0.2 --untar
+helm pull nareshwart/sampleapp --version 0.2 --untar
 
 ```
 ```sh

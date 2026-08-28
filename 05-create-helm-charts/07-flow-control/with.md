@@ -17,8 +17,8 @@
 
 ```sh
 # get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/wchart1
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/07-flow-control/wchart1
 ```
 ```sh
 cat values.yaml  # observe the values 
@@ -27,7 +27,7 @@ cat templates/deployment.yaml  # observe if else condition used for replicas
 ```sh
 # dry run the chart and observe the output rendered properly 
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/wchart1
+cd $HOME/helm/05-create-helm-charts/07-flow-control/wchart1
 helm install wc1 . --dry-run 
 ```
 ```yaml
@@ -76,8 +76,8 @@ spec:
 
 ```sh
 # get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/wchart2
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/07-flow-control/wchart2
 ```
 ```sh
 cat values.yaml  # observe the values 
@@ -86,6 +86,6 @@ cat templates/deployment.yaml  # observe if else condition used for replicas
 ```sh
 # dry run the chart and observe the output rendered properly 
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/wchart2
+cd $HOME/helm/05-create-helm-charts/07-flow-control/wchart2
 helm install wc2 . --dry-run 
 ```

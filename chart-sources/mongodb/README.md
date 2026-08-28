@@ -1,7 +1,7 @@
 ## Get Repo Info
 
 ```console
-helm repo add lerndevops https://lerndevops.github.io/helm-charts/
+helm repo add nareshwart https://nareshwart.github.io/helm/
 helm repo update
 ```
 
@@ -9,7 +9,7 @@ helm repo update
 
 ```console
 # Helm 3
-$ helm install [RELEASE_NAME] lerndevops/mongodb
+$ helm install [RELEASE_NAME] nareshwart/mongodb
 ```
 
 ## Uninstall Chart
@@ -23,6 +23,6 @@ $ helm uninstall [RELEASE_NAME]
 
 ```console
 # Helm 3
-$ helm upgrade [RELEASE_NAME] lerndevops/mongodb
+$ helm upgrade [RELEASE_NAME] nareshwart/mongodb
 ```
 

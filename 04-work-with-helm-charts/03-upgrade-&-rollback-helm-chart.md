@@ -2,7 +2,7 @@
 
 ## Search Helm Repo for nginxdemo
 
-   -  **[Review nginxdemo chart in Github Repo](https://github.com/lerndevops/helm-charts/tree/main/packages)**
+   -  **[Review nginxdemo chart in Github Repo](https://github.com/nareshwart/helm/tree/main/packages)**
    -  **nginxdemo has 4 chart versions (0.1, 0.2, 0.3, 0.4)**
    -  **[we can also review on Artifacthub.io](https://artifacthub.io/packages/helm/sample-helm-charts/nginxdemo)**
 
@@ -10,8 +10,8 @@
 ```t
 # Search Helm Repo
 
-    helm repo add lerndevops https://lerndevops.github.io/helm-charts/
-    helm search repo lerndevops/nginxdemo
+    helm repo add nareshwart https://nareshwart.github.io/helm/
+    helm search repo nareshwart/nginxdemo
 
     Note: Should display latest version of nginxdemo from lerndevops helm repo
 
@@ -31,8 +31,8 @@
 
 ```t
 # Install Helm Chart by specifying Chart Version
-    helm install nginxdemo lerndevops/nginxdemo --version "CHART-VERSION"
-    helm install nginxdemo lerndevops/nginxdemo --version "0.1"
+    helm install nginxdemo nareshwart/nginxdemo --version "CHART-VERSION"
+    helm install nginxdemo nareshwart/nginxdemo --version "0.1"
 
 # List Helm Release
     helm list 
@@ -50,7 +50,7 @@
 
 ```t
 # Helm Upgrade using Chart Version
-    helm upgrade nginxdemo lerndevops/nginxdemo --version "0.2"
+    helm upgrade nginxdemo nareshwart/nginxdemo --version "0.2"
 
 # List Helm Release
     helm list 
@@ -70,7 +70,7 @@
 
 ```t
 # Helm Upgrade using Chart Version
-    helm upgrade nginxdemo lerndevops/nginxdemo
+    helm upgrade nginxdemo nareshwart/nginxdemo
 
 # List Helm Release
     helm list 
@@ -146,7 +146,7 @@
 
 # Helm Upgrade
     helm upgrade <RELEASE-NAME> <repo_name_in_your_local_desktop/chart_name> --set <OVERRIDE-VALUE-FROM-values.yaml>
-    helm upgrade nginxdemo lerndevops/nginxdemo --set "nginximage=nginx:latest"
+    helm upgrade nginxdemo nareshwart/nginxdemo --set "nginximage=nginx:latest"
 
 # List Helm Releases
     helm list 

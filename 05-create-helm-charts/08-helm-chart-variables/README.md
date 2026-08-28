@@ -1,11 +1,11 @@
 ## define variables
 
-#### examin the varchart1 from [github repo](https://github.com/lerndevops/helm-charts/tree/main/05-create-helm-charts/08-helm-chart-variables/varchart1) 
+#### examin the varchart1 from [github repo](https://github.com/nareshwart/helm/tree/main/05-create-helm-charts/08-helm-chart-variables/varchart1) 
 
 ```sh
 # get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/08-helm-chart-variables/varchart1
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/08-helm-chart-variables/varchart1
 cat templates/deployment.yaml
 ```
 ```yaml 
@@ -45,6 +45,6 @@ spec:
 ```sh
 # dry run the chart and observe the output rendered properly 
 
-cd $HOME/helm-charts/05-create-helm-charts/08-helm-chart-variables/varchart1
+cd $HOME/helm/05-create-helm-charts/08-helm-chart-variables/varchart1
 helm install vch1-rel . --dry-run 
 ```

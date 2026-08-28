@@ -7,8 +7,8 @@
 
 ```sh
 # get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/06-named-templates/ntchart1
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/06-named-templates/ntchart1
 cat templates/deployment.yaml
 ```
 ```yaml 
@@ -27,7 +27,7 @@ metadata:
 ```sh
 # dry run the chart and observe the output rendered properly 
 
-cd $HOME/helm-charts/05-create-helm-charts/06-named-templates/ntchart1
+cd $HOME/helm/05-create-helm-charts/06-named-templates/ntchart1
 helm install ntchart1-rel . --dry-run 
 ```
 
@@ -37,8 +37,8 @@ helm install ntchart1-rel . --dry-run
 
 ```sh
 # get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/06-named-templates/ntchart2
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/06-named-templates/ntchart2
 cat templates/deployment.yaml
 ```
 ```yaml 
@@ -58,7 +58,7 @@ metadata:
 ```sh
 # dry run the chart and observe the output rendered properly 
 
-cd $HOME/helm-charts/05-create-helm-charts/06-named-templates/ntchart2
+cd $HOME/helm/05-create-helm-charts/06-named-templates/ntchart2
 helm install ntchart2-rel . --dry-run 
 ```
 
@@ -72,8 +72,8 @@ helm install ntchart2-rel . --dry-run
 
 ```sh
 # get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/06-named-templates/ntchart3
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/06-named-templates/ntchart3
 cat templates/_helpers.tpl 
 ```
 ```sh 
@@ -86,7 +86,7 @@ cat templates/_helpers.tpl
 ```sh
 # dry run the chart and observe the output rendered properly 
 
-cd $HOME/helm-charts/05-create-helm-charts/06-named-templates/ntchart3
+cd $HOME/helm/05-create-helm-charts/06-named-templates/ntchart3
 helm install ntchart3-rel . --dry-run 
 ```
 ---
@@ -94,14 +94,14 @@ helm install ntchart3-rel . --dry-run
 
 ```sh
 # get the chart to local
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/06-named-templates/ntchart4
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/06-named-templates/ntchart4
 cat templates/_helpers.tpl
 cat templates/_labels.tpl
 ```
 ```sh
 # dry run the chart and observe the output rendered properly
 
-cd $HOME/helm-charts/05-create-helm-charts/06-named-templates/ntchart4
+cd $HOME/helm/05-create-helm-charts/06-named-templates/ntchart4
 helm install ntchart4-rel . --dry-run
 ```

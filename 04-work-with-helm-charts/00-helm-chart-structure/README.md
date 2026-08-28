@@ -46,5 +46,5 @@
 #### `templates/service.yaml`: **A basic manifest for creating a service endpoint for your deployment**
 #### `templates/_helpers.tpl`: **A place to put template helpers that you can re-use throughout the chart**
 
-## [know your chart](https://github.com/lerndevops/helm-charts/blob/main/04-work-with-helm-charts/00-helm-chart-structure/know-your-chart.md) 
+## [know your chart](https://github.com/nareshwart/helm/blob/main/04-work-with-helm-charts/00-helm-chart-structure/know-your-chart.md) 
 

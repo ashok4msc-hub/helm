@@ -4,12 +4,12 @@
 ```t
 # add & Search Helm Repo
 
-    helm repo add lerndevops https://lerndevops.github.io/helm-charts/
-    helm search repo lerndevops/nginxdemo
+    helm repo add nareshwart https://nareshwart.github.io/helm/
+    helm search repo nareshwart/nginxdemo
 
 # install a chart from repo 
-    helm install sampleapp lerndevops/sampleapp
-    helm install mynginx lerndevops/nginxdemo
+    helm install sampleapp nareshwart/sampleapp
+    helm install mynginx nareshwart/nginxdemo
 ```
 ## uninstall Helm Relase - NO FLAGS 
 ```t
@@ -25,9 +25,9 @@
 ## Uninstall Helm Release with --keep-history Flag
 ```t
 # install, upgrade & rollback a Helm Chart
-    helm install mynginx lerndevops/nginxdemo --version 0.1
-    helm upgrade mynginx lerndevops/nginxdemo --version 0.2
-    helm upgrade mynginx lerndevops/nginxdemo --version 0.3
+    helm install mynginx nareshwart/nginxdemo --version 0.1
+    helm upgrade mynginx nareshwart/nginxdemo --version 0.2
+    helm upgrade mynginx nareshwart/nginxdemo --version 0.3
     helm rollback mynginx 
 
 # List Helm Releases

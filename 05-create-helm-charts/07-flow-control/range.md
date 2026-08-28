@@ -7,8 +7,8 @@
 
 ```sh
 # get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/rchart1
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/07-flow-control/rchart1
 ```
 ```sh
 cat values.yaml  # observe the values 
@@ -17,7 +17,7 @@ cat templates/ns.yaml  # observe if else condition used for replicas
 ```sh
 # dry run the chart and observe the output rendered properly 
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/rchart1
+cd $HOME/helm/05-create-helm-charts/07-flow-control/rchart1
 helm install rc1 . --dry-run 
 ```
 ---
@@ -27,8 +27,8 @@ helm install rc1 . --dry-run
 
 ```sh
 # get the chart to local 
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/rchart2
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/07-flow-control/rchart2
 ```
 ```sh
 cat values.yaml  # observe the values 
@@ -37,7 +37,7 @@ cat templates/ns.yaml  # observe if else condition used for replicas
 ```sh
 # dry run the chart and observe the output rendered properly 
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/rchart2
+cd $HOME/helm/05-create-helm-charts/07-flow-control/rchart2
 helm install rc2 . --dry-run 
 ```
 ### range with dict/map
@@ -45,8 +45,8 @@ helm install rc2 . --dry-run
 
 ```sh
 # get the chart to local
-cd $HOME ; git clone https://github.com/lerndevops/helm-charts
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/rchart3
+cd $HOME ; git clone https://github.com/nareshwart/helm
+cd $HOME/helm/05-create-helm-charts/07-flow-control/rchart3
 ```
 ```sh
 cat values.yaml  # observe the values
@@ -56,6 +56,6 @@ cat templates/cm-with-vars.yaml
 ```sh
 # dry run the chart and observe the output rendered properly
 
-cd $HOME/helm-charts/05-create-helm-charts/07-flow-control/rchart3
+cd $HOME/helm/05-create-helm-charts/07-flow-control/rchart3
 helm install rc3 . --dry-run
 ```
